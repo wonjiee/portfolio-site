@@ -1,8 +1,15 @@
 ### 조회
-GET http://localhost:8080/api/projects
+GET http://localhost:8081/api/projects
+
+### 테스트
+GET http://localhost:8081/test
+
+### 인증 테스트
+GET http://localhost:8081/api/test
+Authorization: Bearer {{token}}
 
 ### 생성
-POST http://localhost:8080/api/projects
+POST http://localhost:8081/api/projects
 Content-Type: application/json
 
 {
@@ -12,7 +19,7 @@ Content-Type: application/json
 }
 
 ### 생성
-POST http://localhost:8080/api/projects
+POST http://localhost:8081/api/projects
 Content-Type: application/json
 
 {
@@ -23,7 +30,7 @@ Content-Type: application/json
 
 
 ### 수정
-PUT http://localhost:8080/api/projects/1
+PUT http://localhost:8081/api/projects/1
 Content-Type: application/json
 
 {
@@ -33,4 +40,25 @@ Content-Type: application/json
 }
 
 ### 삭제
-DELETE http://localhost:8080/api/projects/1
+DELETE http://localhost:8081/api/projects/1
+
+### 회원가입
+POST http://localhost:8081/api/auth/signup
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "{{adminPassword}}"
+}
+
+### 로그인
+POST http://localhost:8081/api/auth/login
+Content-Type: application/json
+
+{
+"username":"admin",
+"password":"{{adminPassword}}"
+}
+
+### 포스트
+GET http://localhost:8081/api/posts
