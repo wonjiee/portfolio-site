@@ -14,8 +14,7 @@ import java.time.LocalDateTime;
 public class Post {
 
     @Id
-    @GeneratedValue(strategy =
-            GenerationType.IDENTITY)
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     private String title;
@@ -25,10 +24,15 @@ public class Post {
 
     private LocalDateTime createdAt;
 
+    /** 작을수록 목록 앞쪽 (고정 글 다음) */
+    private int sortOrder;
+
+    /** 목록 상단 고정 */
+    private boolean pinned;
+
     @PrePersist
     public void prePersist() {
 
-        this.createdAt =
-                LocalDateTime.now();
+        this.createdAt = LocalDateTime.now();
     }
 }
