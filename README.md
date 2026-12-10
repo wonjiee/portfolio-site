@@ -3,5 +3,5 @@
 
 https://vercel.com
 https://render.com
-https://railway.com
+https://tidbcloud.com
 https://uptimerobot.com
