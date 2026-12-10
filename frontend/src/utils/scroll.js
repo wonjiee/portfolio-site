@@ -1,4 +1,6 @@
 export const HOME_SECTION_HASHES = [
+  '#about',
+  '#credentials',
   '#contact',
   '#portfolio',
   '#blog'
