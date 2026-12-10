@@ -90,6 +90,24 @@
         </li>
         <li>
           <a
+              href="/#about"
+              :class="{ active: route.path === '/' && route.hash === '#about' }"
+              @click="goHomeSection('#about', $event)"
+          >
+            About
+          </a>
+        </li>
+        <li>
+          <a
+              href="/#credentials"
+              :class="{ active: route.path === '/' && route.hash === '#credentials' }"
+              @click="goHomeSection('#credentials', $event)"
+          >
+            Credentials
+          </a>
+        </li>
+        <li>
+          <a
               href="/#portfolio"
               :class="{ active: isProjectsActive }"
               @click="goPortfolio"

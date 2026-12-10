@@ -2092,6 +2092,24 @@ section,
   aspect-ratio: 4/3;
 }
 
+/* 카드 폭이 좁으면 오버레이 내용이 위로 잘리지 않도록 높이 확보 */
+.portfolio .portfolio-entry {
+  container-type: inline-size;
+}
+
+@container (max-width: 480px) {
+  .portfolio .portfolio-entry .entry-image {
+    aspect-ratio: 4/3;
+  }
+}
+
+@container (max-width: 340px) {
+  .portfolio .portfolio-entry .entry-image .entry-overlay .entry-summary {
+    min-height: 1.45em;
+    -webkit-line-clamp: 1;
+  }
+}
+
 @media (min-width: 1200px) {
   .portfolio .portfolio-item .entry-title {
     font-size: 20px;
