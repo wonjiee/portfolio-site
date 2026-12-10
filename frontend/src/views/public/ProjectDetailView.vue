@@ -80,6 +80,19 @@
             </div>
 
             <div
+                v-if="youtubeEmbedUrl"
+                class="project-video ratio ratio-16x9 mt-3"
+            >
+              <iframe
+                  :src="youtubeEmbedUrl"
+                  :title="`${project.title} 플레이 영상`"
+                  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+              ></iframe>
+            </div>
+
+            <div
                 v-if="project.techStack"
                 class="tech-stack-badges mt-3"
             >
@@ -138,7 +151,10 @@
                   rel="noopener"
                   class="btn btn-primary me-2"
               >
-                Demo
+                <template v-if="youtubeEmbedUrl">
+                  <i class="bi bi-youtube"></i> 플레이 영상
+                </template>
+                <template v-else>Demo</template>
               </a>
               <router-link
                   to="/projects"
@@ -164,7 +180,7 @@
 import { ref, computed, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import api from '@/api/axios'
-import { parseTechStack } from '@/utils/project'
+import { parseTechStack, toYoutubeEmbedUrl } from '@/utils/project'
 import { renderMarkdown } from '@/utils/markdown'
 
 const route = useRoute()
@@ -175,6 +191,7 @@ const loadError = ref(false)
 
 const techTags = computed(() => parseTechStack(project.value.techStack))
 const renderedDescription = computed(() => renderMarkdown(project.value.description))
+const youtubeEmbedUrl = computed(() => toYoutubeEmbedUrl(project.value.demoUrl))
 
 async function loadProject() {
 
@@ -221,5 +238,10 @@ watch(
   font-family: inherit;
   font-size: 1rem;
   margin-bottom: 1.5rem;
+}
+
+.project-video {
+  border-radius: 0.375rem;
+  overflow: hidden;
 }
 </style>
