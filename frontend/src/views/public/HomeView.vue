@@ -82,7 +82,7 @@
               </div>
             </div>
             <img
-                src="/style/img/profile/profile.jpg"
+                src="/style/img/profile/profile.webp"
                 alt="Jiwon Eom"
                 class="img-fluid hero-main-image"
             >
@@ -120,7 +120,7 @@
           <div class="profile-image-wrapper">
             <div class="profile-image">
               <img
-                  src="/style/img/profile/profile.jpg"
+                  src="/style/img/profile/profile.webp"
                   alt="Profile"
                   class="img-fluid"
               >
@@ -725,6 +725,15 @@ onMounted(async () => {
   await Promise.all([loadFeaturedProjects(), loadPosts()])
   await nextTick()
   refreshAos()
+
+  // 뒤로/앞으로 가기로 돌아온 경우: 주소의 #해시 대신 떠날 때의 스크롤 위치를 복원
+  const savedScroll = window.history.state?.scroll
+
+  if (savedScroll) {
+
+    window.scrollTo({ left: savedScroll.left, top: savedScroll.top })
+    return
+  }
 
   if (isHomeSectionHash(route.hash)) {
 

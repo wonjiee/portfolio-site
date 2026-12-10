@@ -51,7 +51,7 @@
 
       <div class="profile-img">
         <img
-            src="/style/img/profile/profile2.jpeg"
+            src="/style/img/profile/profile2.webp"
             alt="Profile"
             class="img-fluid rounded-circle"
         >
