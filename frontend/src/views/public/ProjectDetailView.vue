@@ -107,7 +107,10 @@
             </p>
 
             <h3>Overview</h3>
-            <p>{{ project.description }}</p>
+            <div
+                class="markdown-body project-markdown"
+                v-html="renderedDescription"
+            ></div>
 
             <ul class="list-unstyled">
               <li v-if="project.period">
@@ -162,6 +165,7 @@ import { ref, computed, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import api from '@/api/axios'
 import { parseTechStack } from '@/utils/project'
+import { renderMarkdown } from '@/utils/markdown'
 
 const route = useRoute()
 const project = ref({})
@@ -170,6 +174,7 @@ const notFound = ref(false)
 const loadError = ref(false)
 
 const techTags = computed(() => parseTechStack(project.value.techStack))
+const renderedDescription = computed(() => renderMarkdown(project.value.description))
 
 async function loadProject() {
 
@@ -208,3 +213,13 @@ watch(
 )
 
 </script>
+
+<style scoped>
+.project-markdown {
+  background: transparent;
+  color: inherit;
+  font-family: inherit;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+</style>
