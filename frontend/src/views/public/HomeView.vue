@@ -220,6 +220,64 @@
 
   </section>
 
+  <!-- Certifications & Awards -->
+  <section
+      id="credentials"
+      class="resume section"
+  >
+
+    <div class="container section-title">
+      <h2>Credentials</h2>
+      <p>자격증 · 수상</p>
+    </div>
+
+    <div
+        class="container"
+        data-aos="fade-up"
+    >
+
+      <div class="row g-5">
+
+        <div
+            v-for="group in credentialGroups"
+            :key="group.title"
+            class="col-lg-6 education-section credential-group"
+            data-aos="fade-up"
+        >
+          <div class="section-header">
+            <h2>
+              <i :class="group.icon"></i>
+              {{ group.title }}
+            </h2>
+          </div>
+
+          <div class="education-timeline">
+            <div class="timeline-track"></div>
+
+            <div
+                v-for="item in group.items"
+                :key="item.title"
+                class="education-item"
+            >
+              <div class="timeline-marker"></div>
+              <div class="education-content">
+                <div class="degree-header">
+                  <h3>{{ item.title }}</h3>
+                  <span class="year">{{ item.date }}</span>
+                </div>
+                <div class="institution">{{ item.issuer }}</div>
+                <p v-if="item.detail">{{ item.detail }}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
   <!-- Featured Projects -->
   <section
       id="portfolio"
@@ -511,14 +569,14 @@ const contactError = ref('')
 
 const journeyTimeline = [
   {
-    year: '2024.09 - Present',
-    title: '부경대학교 프로그래밍 동아리 WAP',
+    year: '2024.09 - 2026.12',
+    title: '국립부경대학교 프로그래밍 동아리 WAP',
     detail: '게임 개발 및 알고리즘 스터디 참여'
   },
   {
-    year: '2021.03 - Present',
-    title: '부경대학교 컴퓨터 공학 전공',
-    detail: '학사 과정 재학 중'
+    year: '2021.03 - 2027.02',
+    title: '국립부경대학교 컴퓨터공학 전공',
+    detail: '학사 과정 졸업 예정'
   }
 ]
 
@@ -539,13 +597,35 @@ const skillCategories = [
     title: 'Backend',
     icon: 'bi bi-server',
     description: '서버 구축 및 데이터 처리',
-    tags: ['Spring Boot', 'JPA', 'JWT', 'MariaDB']
+    tags: ['Spring Boot', 'JPA', 'JWT', 'MySQL', 'TiDB']
   },
   {
     title: 'Tools',
     icon: 'bi bi-tools',
     description: '개발 환경 및 협업 도구',
     tags: ['Git', 'GitHub', 'Gradle', 'IntelliJ']
+  }
+]
+
+const credentialGroups = [
+  {
+    title: '자격증',
+    icon: 'bi bi-patch-check',
+    items: [
+      { title: 'SQL개발자 (SQLD)', issuer: '한국데이터산업진흥원', date: '2026.12', detail: '최종합격' },
+      { title: '데이터분석준전문가 (ADsP)', issuer: '한국데이터산업진흥원', date: '2026.11', detail: '최종합격' },
+      { title: '정보처리기사', issuer: '한국산업인력공단', date: '2026.09', detail: '최종합격' },
+      { title: 'TOEIC Speaking', issuer: 'ETS', date: '2026.09', detail: '140점 · Intermediate High' }
+    ]
+  },
+  {
+    title: '수상',
+    icon: 'bi bi-trophy',
+    items: [
+      { title: '2026 컴퓨터·인공지능공학부 DevDay 캡스톤디자인 경진대회 장려상', issuer: '국립부경대학교 소프트웨어융합혁신원', date: '2026.12' },
+      { title: '2026 소프트웨어융합혁신원 프로그래밍 경진대회 장려상', issuer: '국립부경대학교 소프트웨어융합혁신원', date: '2026.05' },
+      { title: '2025학년도 1학기 프로그래밍 경진대회 장려상', issuer: '국립부경대학교 소프트웨어융합혁신원', date: '2025.05' }
+    ]
   }
 ]
 
