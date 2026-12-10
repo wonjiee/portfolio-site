@@ -576,7 +576,7 @@ const journeyTimeline = [
   {
     year: '2021.03 - 2027.02',
     title: '국립부경대학교 컴퓨터공학 전공',
-    detail: '학사 과정 졸업 예정'
+    detail: '학사 과정 졸업 예정 · 학점 4.21 / 4.5'
   }
 ]
 
