@@ -58,6 +58,10 @@ public class PostService {
         target.setSortOrder(source.getSortOrder());
         target.setPinned(source.isPinned());
 
+        if (source.getCreatedAt() != null) {
+            target.setCreatedAt(source.getCreatedAt());
+        }
+
         return repository.save(target);
     }
 

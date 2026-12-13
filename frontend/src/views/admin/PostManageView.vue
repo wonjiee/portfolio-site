@@ -36,6 +36,14 @@
               style="width: 6rem"
           >
         </div>
+        <div class="col-auto">
+          <label class="form-label small mb-0">작성일</label>
+          <input
+              v-model="createdDate"
+              type="date"
+              class="form-control"
+          >
+        </div>
         <div class="col-auto d-flex align-items-end">
           <div class="form-check">
             <input
@@ -112,6 +120,7 @@
               고정
             </span>
             <span class="badge bg-secondary me-1">순서 {{ post.sortOrder }}</span>
+            <span class="small text-muted">{{ post.createdAt?.slice(0, 10) }}</span>
             <h5 class="mb-0 mt-1">{{ post.title }}</h5>
           </div>
           <div class="btn-group btn-group-sm">
@@ -206,6 +215,10 @@ const title = ref('')
 const content = ref('')
 const sortOrder = ref(1)
 const pinned = ref(false)
+// 작성일(YYYY-MM-DD). 비워 두면 새 글은 저장 시각으로 정해짐
+const createdDate = ref('')
+// 수정 중인 글의 원래 시각(HH:mm:ss). 날짜만 바꿔도 같은 날 글끼리 순서가 유지되도록 보존
+const createdTime = ref('')
 
 const previewHtml = computed(() => renderMarkdown(content.value))
 
@@ -231,8 +244,21 @@ function postPayload() {
     title: title.value,
     content: content.value,
     sortOrder: sortOrder.value,
-    pinned: pinned.value
+    pinned: pinned.value,
+    createdAt: createdAtPayload()
   }
+}
+
+function createdAtPayload() {
+
+  if (!createdDate.value) {
+    return null
+  }
+
+  const time = createdTime.value
+      || new Date().toTimeString().slice(0, 8)
+
+  return `${createdDate.value}T${time}`
 }
 
 function toPayload(post) {
@@ -252,6 +278,8 @@ function resetForm() {
   content.value = ''
   sortOrder.value = sortedPosts.value.length + 1
   pinned.value = false
+  createdDate.value = ''
+  createdTime.value = ''
 }
 
 function editPost(post) {
@@ -261,6 +289,8 @@ function editPost(post) {
   content.value = post.content
   sortOrder.value = post.sortOrder
   pinned.value = post.pinned
+  createdDate.value = post.createdAt?.slice(0, 10) ?? ''
+  createdTime.value = post.createdAt?.slice(11, 19) ?? ''
 }
 
 async function loadPosts() {
