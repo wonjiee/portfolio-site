@@ -612,6 +612,7 @@ const credentialGroups = [
     title: '자격증',
     icon: 'bi bi-patch-check',
     items: [
+      { title: '빅데이터분석기사', issuer: '한국데이터산업진흥원', date: '2026.12', detail: '최종합격' },
       { title: 'SQL개발자 (SQLD)', issuer: '한국데이터산업진흥원', date: '2026.12', detail: '최종합격' },
       { title: '데이터분석준전문가 (ADsP)', issuer: '한국데이터산업진흥원', date: '2026.11', detail: '최종합격' },
       { title: '정보처리기사', issuer: '한국산업인력공단', date: '2026.09', detail: '최종합격' },
