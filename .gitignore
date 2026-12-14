@@ -40,3 +40,6 @@ backend/src/main/resources/application-secret.yaml
 
 # Mac
 .DS_Store
+
+# HTTP Client 개인 환경 변수 (비밀번호, 토큰)
+http-client.private.env.json

@@ -1,3 +1,6 @@
+# 비밀번호·토큰은 이 파일에 직접 적지 말고 http-client.private.env.json(.gitignore 처리됨)에 넣어 쓰세요.
+# 예: { "dev": { "adminPassword": "...", "token": "..." } }
+
 ### 조회
 GET http://localhost:8081/api/projects
 
@@ -56,8 +59,8 @@ POST http://localhost:8081/api/auth/login
 Content-Type: application/json
 
 {
-"username":"admin",
-"password":"{{adminPassword}}"
+"username": "admin",
+"password": "{{adminPassword}}"
 }
 
 ### 포스트
