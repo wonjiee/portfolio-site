@@ -21,8 +21,8 @@
               <span class="hero-title-sub">Software Developer</span>
             </h1>
             <p class="lead">
-              웹·모바일 서비스부터 실시간 게임 시스템까지, 아이디어를 동작하는 소프트웨어로 설계하고 구현합니다.
-              클라이언트와 백엔드·DB를 아우르며 문제를 끝까지 해결하는 개발을 지향합니다.
+              컴퓨터공학을 전공하며 웹, 앱, 게임 프로젝트를 만들어 왔습니다.
+              새로운 기술을 배워 직접 프로젝트로 구현해 보는 것을 좋아합니다.
             </p>
 
             <div
@@ -134,15 +134,15 @@
         >
           <div class="about-content">
             <div class="intro">
-              <h2>안녕하세요, 소프트웨어 개발자 엄지원입니다</h2>
+              <h2>안녕하세요, 엄지원입니다</h2>
               <p>
-                머릿속 아이디어를 실제 사용자가 경험할 수 있는 서비스와 시스템으로 구현하고, 피드백과 데이터를 바탕으로 개선하는 과정을 좋아합니다.
+                머릿속 아이디어를 직접 구현해 실제로 사용할 수 있는 결과물로 만드는 것을 좋아합니다.
               </p>
               <p>
-                Spring Boot 기반 백엔드와 Vue·Android 클라이언트 개발부터, 알고리즘을 활용한 절차적 맵 생성 및 자동화 도구 제작까지 플랫폼에 구애받지 않고 필요한 기술을 익혀 프로젝트에 적용해 왔습니다.
+                웹 사이트, Android 앱, Unity 게임 등 여러 환경에서 프로젝트를 진행하며 기획부터 개발, 배포까지 경험했습니다.
               </p>
               <p>
-                설계부터 배포·운영까지의 전체 흐름을 이해하며, 복잡한 문제를 구조적으로 풀어내는 개발자를 지향합니다.
+                직접 만든 결과물을 써 보면서 불편한 점이나 문제를 하나씩 고쳐 나가는 과정을 좋아합니다.
               </p>
             </div>
 
@@ -432,7 +432,7 @@
           <div class="info-box">
             <h3>연락처</h3>
             <p class="mb-4">
-              프로젝트나 채용 관련 문의는 언제든 편하게 연락해 주세요.
+              궁금한 점이 있다면 편하게 연락해 주세요.
             </p>
 
             <div class="info-item">
@@ -584,25 +584,25 @@ const skillCategories = [
   {
     title: 'Backend',
     icon: 'bi bi-server',
-    description: 'REST API 서버 구축, 인증 및 데이터 처리',
+    description: '서버 구축 및 데이터 처리',
     tags: ['Java', 'Spring Boot', 'Spring Security', 'JPA', 'JWT', 'MySQL', 'TiDB']
   },
   {
     title: 'Web Frontend',
     icon: 'bi bi-window',
-    description: '반응형 웹 화면 구성 및 상태·데이터 연동',
+    description: '웹 화면 구성 및 데이터 연동',
     tags: ['Vue 3', 'JavaScript', 'Vite', 'Pinia', 'Bootstrap']
   },
   {
     title: 'App & Game',
     icon: 'bi bi-layers',
-    description: '모바일 앱 및 실시간 클라이언트 시스템 구현',
+    description: '모바일 앱 및 게임 클라이언트 구현',
     tags: ['Android', 'Retrofit', 'Unity', 'C#', 'URP', 'Addressables']
   },
   {
     title: 'Tools & Infra',
     icon: 'bi bi-tools',
-    description: '버전 관리, 컨테이너 빌드 및 클라우드 배포',
+    description: '개발 환경 및 배포, 운영',
     tags: ['Git', 'GitHub', 'Docker', 'Gradle', 'Vercel', 'Render']
   }
 ]
@@ -623,7 +623,7 @@ const credentialGroups = [
     title: '수상',
     icon: 'bi bi-trophy',
     items: [
-      { title: '2026 컴퓨터·인공지능공학부 DevDay 캡스톤디자인 경진대회 장려상', issuer: '국립부경대학교 소프트웨어융합혁신원', date: '2026.12', detail: '4인 멀티플레이 협동 게임 「사노비」' },
+      { title: '2026 컴퓨터·인공지능공학부 DevDay 캡스톤디자인 경진대회 장려상', issuer: '국립부경대학교 소프트웨어융합혁신원', date: '2026.12', detail: '사노비 (4인 멀티플레이 협동 공포 게임)' },
       { title: '2026 소프트웨어융합혁신원 프로그래밍 경진대회 장려상', issuer: '국립부경대학교 소프트웨어융합혁신원', date: '2026.05' },
       { title: '2025학년도 1학기 프로그래밍 경진대회 장려상', issuer: '국립부경대학교 소프트웨어융합혁신원', date: '2025.05' }
     ]
