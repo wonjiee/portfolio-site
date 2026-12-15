@@ -99,6 +99,15 @@
         </li>
         <li>
           <a
+              href="/#skills"
+              :class="{ active: route.path === '/' && route.hash === '#skills' }"
+              @click="goHomeSection('#skills', $event)"
+          >
+            Skills
+          </a>
+        </li>
+        <li>
+          <a
               href="/#credentials"
               :class="{ active: route.path === '/' && route.hash === '#credentials' }"
               @click="goHomeSection('#credentials', $event)"
@@ -133,15 +142,7 @@
             Contact
           </a>
         </li>
-        <li v-if="!authStore.isAuthenticated">
-          <a
-              href="/login"
-              @click="navigateFromMenu('/login', $event)"
-          >
-            Admin
-          </a>
-        </li>
-        <li v-else>
+        <li v-if="authStore.isAuthenticated">
           <a
               href="/admin"
               @click="navigateFromMenu('/admin', $event)"

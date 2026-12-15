@@ -18,11 +18,11 @@
               <span class="hero-title-name">Jiwon Eom</span>
               <span class="hero-title-sep"></span>
               <br>
-              <span class="hero-title-sub">Game Developer &amp;<br class="d-sm-none"> Computer Science Student</span>
+              <span class="hero-title-sub">Software Developer</span>
             </h1>
             <p class="lead">
-              컴퓨터공학을 전공하며 Unity 기반 게임 개발과 소프트웨어 개발을 공부하고 있습니다.
-              새로운 기술을 배우고 직접 프로젝트로 구현하는 것을 좋아합니다.
+              웹·모바일 서비스부터 실시간 게임 시스템까지, 아이디어를 동작하는 소프트웨어로 설계하고 구현합니다.
+              클라이언트와 백엔드·DB를 아우르며 문제를 끝까지 해결하는 개발을 지향합니다.
             </p>
 
             <div
@@ -35,14 +35,14 @@
                   class="btn btn-primary"
                   @click.prevent="scrollToPortfolio"
               >
-                View My Work
+                프로젝트 보기
               </a>
               <a
                   href="#contact"
                   class="btn btn-outline"
                   @click.prevent="scrollToContact"
               >
-                Get In Touch
+                연락하기
               </a>
             </div>
 
@@ -69,12 +69,12 @@
           <div class="image-container">
             <div class="floating-elements">
               <div class="floating-card card-1">
-                <i class="bi bi-controller"></i>
-                <span>Game Development</span>
+                <i class="bi bi-server"></i>
+                <span>Backend &amp; Web</span>
               </div>
               <div class="floating-card card-2">
-                <i class="bi bi-journal-code"></i>
-                <span>Computer Science</span>
+                <i class="bi bi-layers"></i>
+                <span>App &amp; Game Client</span>
               </div>
               <div class="floating-card card-3">
                 <i class="bi bi-cpu"></i>
@@ -134,15 +134,15 @@
         >
           <div class="about-content">
             <div class="intro">
-              <h2>안녕하세요, 엄지원입니다</h2>
+              <h2>안녕하세요, 소프트웨어 개발자 엄지원입니다</h2>
               <p>
-                머릿속 아이디어를 실제로 구현하여 사람들이 직접 경험할 수 있는 결과물로 만드는 것을 좋아합니다.
+                머릿속 아이디어를 실제 사용자가 경험할 수 있는 서비스와 시스템으로 구현하고, 피드백과 데이터를 바탕으로 개선하는 과정을 좋아합니다.
               </p>
               <p>
-                게임 개발을 중심으로 다양한 프로젝트를 진행하며 기획부터 구현까지의 과정을 경험하고 있으며, 최근에는 절차적 콘텐츠 생성과 같은 기술을 활용해 더욱 흥미로운 경험을 만드는 방법에 관심을 가지고 있습니다.
+                Spring Boot 기반 백엔드와 Vue·Android 클라이언트 개발부터, 알고리즘을 활용한 절차적 맵 생성 및 자동화 도구 제작까지 플랫폼에 구애받지 않고 필요한 기술을 익혀 프로젝트에 적용해 왔습니다.
               </p>
               <p>
-                새로운 기술을 배우고 이를 프로젝트에 적용하며 꾸준히 성장하는 개발자를 목표로 하고 있습니다.
+                설계부터 배포·운영까지의 전체 흐름을 이해하며, 복잡한 문제를 구조적으로 풀어내는 개발자를 지향합니다.
               </p>
             </div>
 
@@ -430,9 +430,9 @@
 
         <div class="col-lg-5">
           <div class="info-box">
-            <h3>Contact Info</h3>
+            <h3>연락처</h3>
             <p class="mb-4">
-
+              프로젝트나 채용 관련 문의는 언제든 편하게 연락해 주세요.
             </p>
 
             <div class="info-item">
@@ -472,7 +472,7 @@
 
         <div class="col-lg-7">
           <div class="contact-form">
-            <h3>Get In Touch</h3>
+            <h3>문의하기</h3>
             <p>이메일과 메시지를 남겨 주세요.</p>
 
             <form @submit.prevent="submitContact">
@@ -571,7 +571,7 @@ const journeyTimeline = [
   {
     year: '2024.09 - 2026.12',
     title: '국립부경대학교 프로그래밍 동아리 WAP',
-    detail: '게임 개발 및 알고리즘 스터디 참여'
+    detail: '팀 프로젝트 개발 및 알고리즘 스터디 참여'
   },
   {
     year: '2021.03 - 2027.02',
@@ -582,28 +582,28 @@ const journeyTimeline = [
 
 const skillCategories = [
   {
-    title: 'Game',
-    icon: 'bi bi-controller',
-    description: '유니티 기반 클라이언트 구현',
-    tags: ['Unity', 'C#']
-  },
-  {
-    title: 'Frontend',
-    icon: 'bi bi-window',
-    description: '웹/앱 화면 구성 및 데이터 연동',
-    tags: ['Android', 'Vue 3', 'Vite', 'Pinia', 'Bootstrap']
-  },
-  {
     title: 'Backend',
     icon: 'bi bi-server',
-    description: '서버 구축 및 데이터 처리',
-    tags: ['Spring Boot', 'JPA', 'JWT', 'MySQL', 'TiDB']
+    description: 'REST API 서버 구축, 인증 및 데이터 처리',
+    tags: ['Java', 'Spring Boot', 'Spring Security', 'JPA', 'JWT', 'MySQL', 'TiDB']
   },
   {
-    title: 'Tools',
+    title: 'Web Frontend',
+    icon: 'bi bi-window',
+    description: '반응형 웹 화면 구성 및 상태·데이터 연동',
+    tags: ['Vue 3', 'JavaScript', 'Vite', 'Pinia', 'Bootstrap']
+  },
+  {
+    title: 'App & Game',
+    icon: 'bi bi-layers',
+    description: '모바일 앱 및 실시간 클라이언트 시스템 구현',
+    tags: ['Android', 'Retrofit', 'Unity', 'C#', 'URP', 'Addressables']
+  },
+  {
+    title: 'Tools & Infra',
     icon: 'bi bi-tools',
-    description: '개발 환경 및 협업 도구',
-    tags: ['Git', 'GitHub', 'Gradle', 'IntelliJ']
+    description: '버전 관리, 컨테이너 빌드 및 클라우드 배포',
+    tags: ['Git', 'GitHub', 'Docker', 'Gradle', 'Vercel', 'Render']
   }
 ]
 
@@ -623,7 +623,7 @@ const credentialGroups = [
     title: '수상',
     icon: 'bi bi-trophy',
     items: [
-      { title: '2026 컴퓨터·인공지능공학부 DevDay 캡스톤디자인 경진대회 장려상', issuer: '국립부경대학교 소프트웨어융합혁신원', date: '2026.12' },
+      { title: '2026 컴퓨터·인공지능공학부 DevDay 캡스톤디자인 경진대회 장려상', issuer: '국립부경대학교 소프트웨어융합혁신원', date: '2026.12', detail: '4인 멀티플레이 협동 게임 「사노비」' },
       { title: '2026 소프트웨어융합혁신원 프로그래밍 경진대회 장려상', issuer: '국립부경대학교 소프트웨어융합혁신원', date: '2026.05' },
       { title: '2025학년도 1학기 프로그래밍 경진대회 장려상', issuer: '국립부경대학교 소프트웨어융합혁신원', date: '2025.05' }
     ]

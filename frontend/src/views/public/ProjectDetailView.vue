@@ -119,7 +119,7 @@
               {{ project.summary }}
             </p>
 
-            <h3>Overview</h3>
+            <h3>개요</h3>
             <div
                 class="markdown-body project-markdown"
                 v-html="renderedDescription"
@@ -127,10 +127,10 @@
 
             <ul class="list-unstyled">
               <li v-if="project.period">
-                <strong>Period:</strong> {{ project.period }}
+                <strong>개발 기간:</strong> {{ project.period }}
               </li>
               <li v-if="project.role">
-                <strong>Role:</strong> {{ project.role }}
+                <strong>담당 역할:</strong> {{ project.role }}
               </li>
             </ul>
 
@@ -154,13 +154,13 @@
                 <template v-if="youtubeEmbedUrl">
                   <i class="bi bi-youtube"></i> 플레이 영상
                 </template>
-                <template v-else>Demo</template>
+                <template v-else>데모 보기</template>
               </a>
               <router-link
                   to="/projects"
                   class="btn btn-outline-secondary"
               >
-                Back to Projects
+                목록으로
               </router-link>
             </div>
 
